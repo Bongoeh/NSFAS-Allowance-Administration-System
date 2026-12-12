@@ -1,0 +1,6 @@
+{
+  "name": "DUT NSFAS Allowance Administration System",
+  "description": "Durban University of Technology NSFAS student allowance verification, two-stage sign-off, payment batch generation, and audit trail administration system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
